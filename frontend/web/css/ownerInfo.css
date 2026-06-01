@@ -1,0 +1,28 @@
+.media_phone{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    margin-top: 16px;
+    align-items: center;
+    width: 100%;
+}
+.media_phone > .mdc-button--raised, .media_phone > .mdc-button--unelevated {
+    padding: 2px 5px 0 2px;
+    margin-bottom: 5px;
+    width: 235px;
+    justify-content: flex-start;
+}
+.mdc-button--unelevated>img{
+    width: 36px;
+    height: 36px;
+    margin-top: -2px;
+}
+.mdc-button--unelevated.viber, .mdc-button--unelevated:not(:disabled).viber{
+    background-color: #7d3daf;
+}
+.mdc-button--unelevated.whatsapp, .mdc-button--unelevated:not(:disabled).whatsapp{
+    background-color: #1bd741;
+}
+.mdc-button--raised:last-child, .mdc-button--unelevated:last-child{
+    margin-bottom: 0;
+}

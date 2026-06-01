@@ -1,0 +1,126 @@
+
+.container-fluid .container {
+    width: auto;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+@media (min-width: 768px) {
+    .container-fluid .container {
+        width: 704px;
+    }
+}
+
+@media (min-width: 1136px) {
+    .container-fluid .container {
+        width: 896px;
+    }
+}
+
+@media (min-width: 1264px) {
+    .container-fluid .container {
+        width: 1024px;
+    }
+}
+
+@media (max-width: 767px) {
+    .card-container, div.map {
+        padding: 0;
+    }
+}
+
+
+/* blur classes */
+@media (min-width: 320px) {
+
+}
+@media (min-width: 480px) {
+    .blur-320 {
+        filter: blur(1px);
+    }
+}
+@media (min-width: 768px) {
+    .blur-320 {
+        filter: blur(2px);
+    }
+    .blur-480 {
+        filter: blur(2px);
+    }
+}
+@media (min-width: 980px) {
+    .blur-320 {
+        filter: blur(3px);
+    }
+    .blur-480 {
+        filter: blur(3px);
+    }
+    .blur-768 {
+        filter: blur(1px);
+    }
+}
+@media (min-width: 1280px) {
+    .blur-980 {
+        filter: blur(1px);
+    }
+}
+@media (min-width: 1920px) {
+    .blur-980 {
+        filter: blur(2px);
+    }
+    .blur-1280 {
+        filter: blur(2px);
+    }
+}
+/**/
+
+.slick-dotted.slick-slider {
+    margin-bottom: 0;
+}
+
+.slick-slide {
+    height:200px;
+    outline: none;
+}
+
+.slick-slide img {
+    height:200px;
+	padding-left: 4px;
+    padding-right: 4px;
+}
+
+button.slick-prev {
+    left: 2%;
+    z-index: 100;
+}
+
+button.slick-next {
+    right: 2%;
+}
+
+.slick-prev:before, .slick-prev:after, .slick-next:before, .slick-next:after {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 30px;
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased; /* Support for all WebKit browsers. */
+    text-rendering: optimizeLegibility; /* Support for Safari and Chrome. */
+    -moz-osx-font-smoothing: grayscale; /* Support for Firefox. */
+    font-feature-settings: 'liga'; /* Support for IE. */
+}
+
+.slick-prev:before, .slick-prev:after {
+    content: '\E5CB';
+}
+
+.slick-next:before, .slick-next:after {
+    content: '\E5CC';
+}

@@ -1,0 +1,36 @@
+.thumbnail {
+    position: relative;
+    padding-bottom: 100%;
+}
+
+.thumbnail a {
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.thumbnail .caption {
+    padding: 16px 20px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, .3);
+}
+
+.line-number {
+    width: 25px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.position-caption-label {
+    color: rgba(0,0,0,0.54);
+    font-size: 12px;
+}

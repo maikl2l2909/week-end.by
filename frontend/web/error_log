@@ -1,0 +1,1 @@
+[28-Jan-2017 08:12:58 Europe/Minsk] PHP Fatal error:  Class 'common\models\SitemapBehavior' not found in /home/weekendb/weekend.by/common/models/Place.php on line 83

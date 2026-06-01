@@ -1,0 +1,462 @@
+@import "./common";
+@import "./grid-card";
+@import "./city-with-map-mobile";
+@import "./mobile-forms";
+
+.price, .map_balloon_price {
+  font-size: 16px;
+  font-weight: 500;
+  //color: #ef6c00;
+  color: rgba(0, 0, 0, .87);
+  text-transform: uppercase;
+}
+
+/* СТИЛИ ИЗ ОТКЛЮЧЕННОГО ФАЙЛА 'city.css' */
+
+.listings h1 {
+  margin: 0;
+}
+
+#PropertySearchForm {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: baseline;
+}
+
+.form-group {
+  display: flex;
+  width: 100%;
+  margin-top: 0 !important;
+  margin-bottom: 0;
+}
+@media (min-width: 768px) {
+  .form-group {
+    width: auto;
+  }
+}
+
+.city-map, .city-map-phone {
+  /*display: none;*/
+  background-color: transparent;
+}
+
+.map_balloon_link {
+  color: inherit;
+  outline: none;
+}
+
+.map_balloon_link:hover {
+  text-decoration: none;
+}
+
+.card_link {
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+}
+
+@media (max-width: 767px) {
+  .city-map {
+    clear: both;
+  }
+}
+@media (min-width: 768px) {
+  .gm-style > div:first-child > div:nth-child(3) {
+    box-shadow: 4px 0px 5px -2px rgba(0,0,0,0.16) inset, 4px 0px 5px -2px rgba(0,0,0,0.23) inset;
+  }
+}
+
+@media (max-width: 767px){
+  .city-map, .city-map-phone {
+    display: block;
+    position: static;
+    height: 530px;
+  }
+  /*.tab-1 {
+      text-align: right;
+      padding-right: 20px;
+  }
+  .tab-2 {
+      text-align: left;
+      padding-left: 20px;
+  }*/
+  .tab-1, .tab-2 {
+    text-transform: uppercase;
+    padding: 18px 20px 18px 20px;
+    text-align: center;
+    border-bottom: 1px solid #d6d6d6;
+    margin-bottom: 15px;
+    color: #797979;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    height: 48px;
+  }
+  /*.tab-1:hover, .tab-2:hover, .tab-1:focus, .tab-2:focus, .tab-1:active, .tab-2:active {
+      border-bottom:1px solid #66afe9;
+      color: #66afe9;
+  }*/
+  .tab-active{
+    padding: 18px 20px 17px 20px;
+    border-bottom: 2px solid #66afe9;
+    color: #66afe9;
+  }
+}
+@media (min-width: 1445px) {
+  .col-xlg-4 {
+    width: 33.33%;
+    width: calc(100% / 3);
+  }
+
+  .listing {
+    padding-right: 0px;
+  }
+
+  div.listings div.row:last-child {
+    padding-right: 15px;
+  }
+}
+
+@media (min-width: 768px) AND (max-width: 1444px) {
+  .listing:nth-child(odd) {
+    padding-right: 8px;
+  }
+
+  .listing:nth-child(even) {
+    padding-left: 8px;
+  }
+}
+
+@media only screen and (min-width : 768px) {
+  .property-search {
+    margin-bottom: 15px;
+  }
+
+  .property-search input, .property-search select, .property-search button {
+    margin-right: 5px;
+  }
+}
+
+@media only screen and (min-width : 992px) {
+  .property-search input, .property-search select {
+    max-width: 150px;
+  }
+}
+
+@media only screen and (min-width : 1200px) {
+  .property-search input, .property-search select {
+    max-width: none;
+    min-width: 210px;
+  }
+}
+
+@media (min-width: 768px) {
+  .h3 {
+    font-size: 15px;
+  }
+}
+
+.gm-style-iw{
+  text-align: center;
+}
+
+.gm-style-iw + div {
+  display: none;
+
+}
+.box-infowindow {
+  text-align: left;
+  max-width: 260px;
+}
+
+.carousel-control img {
+  position: absolute;
+  top: calc(50% - 25px);
+}
+
+.right.carousel-control img {
+  right: 0;
+}
+
+.link-wrapper {
+  position:absolute;
+  height:100%;
+  width:100%;
+  top:0;
+  left:0;
+  z-index:2;
+}
+
+@media (max-width: 768px) {
+  .clear-search-params, .button-search-result {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .clear-search-params {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+@media (min-width: 768px) and (max-width : 1200px) {
+  .button-search-result {
+    width: 30%;
+    margin-bottom: 20px;
+    float: left;
+  }
+
+  .clear-search-params {
+    float: left;
+    margin-top: 5px;
+  }
+}
+
+@media (min-width : 1200px) {
+  .button-search-result {
+    display: inline-flex;
+  }
+}
+
+.circle-clipper {
+  float: left;
+}
+
+.listings {
+  clear: both;
+}
+
+.btn-group>.multiselect{
+  text-align: right;
+  margin-left: 5px;
+  padding-right: 0;
+}
+
+.multiselect-selected-text{
+  width: 275px;
+  white-space: normal;
+  float: left;
+  text-align: left;
+  margin-left: 5px;
+}
+
+.multiselect-container{
+  height: auto;
+}
+
+.dropdown-menu > li > a {
+  white-space: normal;
+  height: auto;
+}
+
+.dropdown-toggle, .multiselect:hover, .multiselect:focus, .btn-default:active, .open > .dropdown-toggle.btn-default:focus, .open > .dropdown-toggle.btn-default:active{
+  /*background: none;*/
+  opacity: 1;
+  font-weight: normal;
+  color: #555555;
+  text-transform: inherit;
+  max-width: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.dropdown-menu{
+  top: calc(100% - 20px);
+}
+
+.property-search input, .property-search select, .multiselect-container, .dropdown-menu{
+  min-width: auto;
+}
+
+.caret {
+  display: inline-block;
+  width: 0;
+  height: 6px;
+  margin-right: 5px;
+  border-top: 5px dashed;
+  border-top: 5px solid \9;
+  border-right: 3px solid transparent;
+  border-left: 3px solid transparent;
+}
+
+#clearSearchParams{
+  margin-top: 0;
+}
+
+.form-inline .multiselect-container li a label.checkbox input[type=checkbox], .form-inline .multiselect-container li a label.radio input[type=radio] {
+  margin-left: -25px;
+}
+
+#sort {
+  margin-right: 5px;
+}
+
+@media (max-width: 450px) {
+  .btn-group>.multiselect, .multiselect-container, .multiselect-native-select, .multiselect-native-select .btn-group, .bootstrap-select{
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 450px) {
+  .bootstrap-select, .bootstrap-select.btn-group .dropdown-menu.inner {
+    width: calc(100% - 25px) !important;
+  }
+  .dropdown-menu {
+    width: calc(100% + 25px);
+  }
+}
+
+@media (min-width: 100px) {
+  .multiselect-container li a label.checkbox input[type=checkbox]{
+    position: absolute;
+    top: calc(50% - 10px);
+  }
+}
+
+@media (max-width: 768px) {
+  .blockBtn {
+    flex-direction: row-reverse;
+    margin-bottom: 15px;
+  }
+  #btnResult {
+    padding: 0;
+  }
+  .button-clear {
+    width: auto;
+  }
+  .bootstrap-select > .dropdown-toggle {
+    width: 100% !important;
+  }
+  .dropdown-menu {
+    width: calc(100% + 25px);
+  }
+  .dropdown .dropdown-menu {
+    width: 100%;
+  }
+  .mdc-layout-grid__cell--span-3-tablet > .city-map {
+    right: 0;
+    top: 64px;
+  }
+  .mdc-layout-grid__cell--span-3-tablet > .city-map > .map-dynamic {
+    border-radius: 0;
+  }
+  .navbar-header > .navbar-brand {
+    font-size: 18px;
+  }
+  .navbar .navbar-nav > li > a, .navbar .navbar-nav > li > a > .mdc-button--unelevated{
+    padding: 0 5px 0 5px;
+    font-size: 13px;
+  }
+  .navbar .navbar-nav > li > a > i {
+    font-size: 16px;
+  }
+  .form-group > .mdc-button {
+    height: auto;
+    min-height: 36px;
+  }
+}
+
+@media (min-width: 991px) {
+  .navbar .navbar-nav > li > .dropdown-menu {
+    width: auto;
+  }
+  .navbar .navbar-nav>li>.dropdown-menu > li > a {
+    padding-right: 15px;
+    white-space: nowrap;
+  }
+  .bootstrap-select > .dropdown-toggle {
+    width: 100% !important;
+  }
+  .dropdown-menu {
+    width: calc(100% - 25px);
+    top: 100%;
+  }
+  .multiselect-container{
+    width: calc(100% - 5px);
+  }
+  .dropdown-menu > li > a {
+    padding: 0 0 0 15px;
+  }
+  .btn-group, .bootstrap-select, .field-sort{
+    margin-right: 5px;
+  }
+  .btn-group:first-child, .bootstrap-select:first-child {
+    margin-right: 0;
+  }
+}
+
+.blockBtn {
+  display: flex;
+}
+
+.footer-dropdown {
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
+  white-space: nowrap;
+  width: auto;
+}
+
+.footer-dropdown > div {
+  padding: 3px 7px;
+  cursor: pointer;
+}
+
+.dropup-footer {
+  display: inline-block;
+  margin-left: 15px;
+}
+
+.bootstrap-select.btn-group .dropdown-toggle .caret {
+  right: 0!important;
+}
+
+.mdc-card__actions > .mdc__label{
+  color: #2874f0;
+  font-size: 0.875rem;
+  font-family: Roboto, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.0892857143em;
+  padding-left: 8px;
+  text-transform: uppercase;
+  line-height: 36px;
+}
+
+#filter {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+}
+
+#filter > button {
+  flex: 0 0 100px;
+}
+
+#filter > #RoomsSearchForm, .btns-group > #RoomsSearchForm {
+  flex: 0 1 100%;
+  margin-right: 15px;
+}
+
+/*
+#filter > #RoomsSearchForm #rooms {
+  border-style: solid;
+  border-width: 2px;
+  font-family: Roboto, sans-serif;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  font-size: 0.875rem;
+  line-height: 2.25rem;
+  font-weight: 500;
+  letter-spacing: 0.0892857143em;
+  text-transform: uppercase;
+  height: 36px;
+  padding: 0 7px;
+  background-color: transparent;
+}*/
+.btns-group {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  padding: 15px;
+}

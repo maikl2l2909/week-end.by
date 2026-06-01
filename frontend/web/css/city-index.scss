@@ -1,0 +1,183 @@
+@import "./common";
+@import "./card";
+@import "@material/layout-grid/mdc-layout-grid";
+@import "@material/card/mdc-card";
+
+.category-block {
+  .category-block-header {
+    display: flex;
+    padding: 24px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .category-block-card {
+    -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+
+    .category-block-card__primary {
+      padding: 1rem;
+
+      .category-block-card__title {
+        margin: 0;
+      }
+
+      .category-block-card__subtitle {
+        margin: 0;
+      }
+    }
+
+    .category-block-card__secondary {
+      padding: 0 1rem 8px;
+    }
+
+    .category-block-card__secondary, .category-block-card__subtitle {
+      color: rgba(0,0,0,.54);
+      color: var(--mdc-theme-text-secondary-on-background,rgba(0,0,0,.54));
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .container-fluid > .row > div {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+div.block-header{
+  height:350px;
+}
+
+.h1-heading-wrapper {
+  position: absolute;
+  bottom: 0;
+  padding: 24px;
+}
+
+div.block-header h1 {
+  color:white;
+  padding: 0;
+  margin: 0;
+}
+
+div.box-business {
+  overflow: hidden;
+}
+
+.box-business-heading {
+  display: flex;
+}
+
+.box-business-heading-title {
+  padding: 24px 0 24px 24px;
+  margin-right: auto;
+}
+
+.box-business-heading-button {
+  align-self: center;
+  margin-right: 5px;
+}
+
+.box-business-heading-button a:active,
+.box-business-heading-button a:hover,
+.box-business-heading-button a:focus {
+  color: #337ab7;
+  box-shadow: none;
+}
+
+@media (max-width: 1200px){
+  .box-business > .listing:nth-of-type(4) {
+    display: none;
+  }
+}
+
+@media (max-width: 987px){
+  .box-business > .listing:nth-of-type(3) {
+    display: none;
+  }
+  .box-business > .listing:nth-of-type(4){
+    display: none;
+  }
+}
+
+.box-business {
+  width: calc(100% + 5px);
+}
+
+.box-business > .listing {
+  padding: 0 5px 0 0;
+}
+
+.box-business .thumbnail {
+  box-shadow: none;
+  margin-bottom: 0;
+}
+
+.box-business .card-footer {
+  border-top: none;
+}
+.business-name{
+  color:#333;
+}
+.box-business-a:hover{
+  color:#337ab7;
+  text-decoration: none;
+}
+.box-business-heading-button span:hover{
+  color: #337ab7;
+}
+
+.carousel-control img {
+  position: absolute;
+  top: calc(50% - 20px);
+}
+
+.link-wrapper {
+  position:absolute;
+  height:100%;
+  width:100%;
+  top:0;
+  left:0;
+  z-index:2;
+}
+
+.card__primary {
+  padding: 1.5rem;
+}
+
+.card__secondary {
+  padding: 0 1.5rem 8px;
+}
+
+.youtube-label {
+  position: absolute;
+  color: #ff0000;
+  z-index: 1;
+  top: 6px;
+  left: 6px;
+}
+.fa-youtube {
+  font-size: 2rem;
+}
+
+.footer-dropdown {
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
+  white-space: nowrap;
+  width: auto;
+}
+
+.footer-dropdown > div {
+  padding: 3px 7px;
+  cursor: pointer;
+}
+
+.dropup-footer {
+  display: inline-block;
+  margin-left: 15px;
+}
+
+.bootstrap-select.btn-group .dropdown-toggle .caret {
+  right: 0!important;
+}

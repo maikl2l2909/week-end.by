@@ -1,0 +1,21 @@
+.categories-ads .category {
+    display: flex;
+    padding: 4px 18px;
+}
+
+.categories-ads span {
+    margin-left: 8px;
+    color: #695050;
+}
+
+.categories-ads i {
+    color: #71768c;
+}
+
+.categories-ads .category:hover {
+    background-color: silver;
+}
+
+h1.mdc-typography--headline5 {
+    margin-top: 0;
+}

@@ -1,0 +1,25 @@
+@import "@material/button/mdc-button";
+@import "@material/typography/mdc-typography";
+@import "@material/layout-grid/mdc-layout-grid";
+@import "@material/fab/mdc-fab";
+
+html, body {
+  font-size: 16px;
+  font-family: Roboto, Arial, sans-serif;
+}
+
+@media (min-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+}
+
+.summary {
+  @extend .mdc-typography--caption;
+}
+
+label {
+  color: rgba(0,0,0,.6);
+  font-size: 0.75rem;
+  font-weight: 400;
+}

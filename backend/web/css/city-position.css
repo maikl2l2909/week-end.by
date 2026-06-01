@@ -1,0 +1,23 @@
+.line-number {
+    width: 25px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.position-caption-label {
+    color: rgba(0,0,0,0.54);
+    font-size: 12px;
+}
+
+h2 {
+    font-weight: 400;
+    margin: 0;
+    white-space: nowrap;
+    position: relative;
+    overflow: hidden;
+    line-height: 32px;
+}

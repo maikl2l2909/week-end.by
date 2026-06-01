@@ -1,0 +1,12 @@
+@use "./common";
+@use "./ad";
+@use "@material/card/mdc-card";
+@use "@material/list/mdc-list";
+
+@media (min-width: 600px) {
+  .navbar .navbar-nav > li > .dropdown-menu {
+    width: auto;
+  }
+}
+
+

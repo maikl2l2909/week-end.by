@@ -1,0 +1,26 @@
+.photoNumber{
+    position: relative;
+}
+.photoNumber .slider .slick-list, .photoNumber .slider{
+    overflow-y: hidden;
+    height: 400px;
+}
+.slick-number{
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 0 7px;
+    font-size: 13px;
+    font-weight: 300;
+}
+@media (max-width: 765px) {
+    .slick-number {
+        bottom: 5px;
+        right: 5px;
+    }
+    .photoNumber .slider .slick-list, .photoNumber .slider{
+        height: auto;
+    }
+}

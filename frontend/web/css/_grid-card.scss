@@ -1,0 +1,49 @@
+@import "@material/card/mdc-card";
+
+.grid-card {
+  .grid-card__primary-action {
+    a {
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      top: 0;
+      left: 0;
+      z-index: 2;
+    }
+  }
+
+  .grid-card__primary {
+    padding: 1rem;
+  }
+
+  .grid-card__title {
+    font-weight: 400;
+    margin: 0;
+  }
+
+  .grid-card__secondary, .grid-card__subtitle {
+    color: rgba(0, 0, 0, .54);
+    color: var(--mdc-theme-text-secondary-on-background, rgba(0, 0, 0, .54));
+  }
+
+  .grid-card__subtitle {
+    margin: 0;
+    /*font-weight: 400;*/
+  }
+
+  .grid-card__secondary {
+    padding: 0 1rem 8px;
+  }
+}
+
+.youtube-label {
+  position: absolute;
+  color: #ff0000;
+  z-index: 1;
+  top: 6px;
+  left: 6px;
+}
+
+.fa-youtube {
+  font-size: 2rem;
+}

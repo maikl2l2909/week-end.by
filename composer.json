@@ -1,0 +1,111 @@
+{
+  "name": "trntv/yii2-starter-kit",
+  "description": "Yii2 Starter Kit Application Template",
+  "keywords": [
+    "yii2",
+    "framework",
+    "start",
+    "cms",
+    "application template",
+    "yii2 advanced"
+  ],
+  "authors": [
+    {
+      "name": "Eugene Terentev",
+      "email": "eugene@terentev.net",
+      "homepage": "http://terentev.net",
+      "role": "Developer"
+    }
+  ],
+  "type": "project",
+  "license": "BSD-3-Clause",
+  "support": {
+    "issues": "https://github.com/trntv/yii2-starter-kit/issues?state=open",
+    "source": "https://github.com/trntv/yii2-starter-kit"
+  },
+  "require": {
+    "php": ">=7.0",
+    "ext-intl": "*",
+    "yiisoft/yii2": "^2.0.6",
+    "yiisoft/yii2-bootstrap": "^2.0.0",
+    "yiisoft/yii2-swiftmailer": "^2.0.0",
+    "yiisoft/yii2-authclient": "^2.0.0",
+    "yiisoft/yii2-jui": "^2.0.0",
+    "asofter/yii2-imperavi-redactor": "^0.0.3",
+    "mihaildev/yii2-elfinder": "^1.0",
+    "trntv/yii2-aceeditor": "^2.0",
+    "trntv/probe": "^0.2",
+    "yii2-starter-kit/yii2-file-kit": "^2.1",
+    "trntv/yii2-glide": "^1.0.0",
+    "trntv/yii2-datetime-widget": "^1.0.0",
+    "trntv/cheatsheet": "^0.1@dev",
+    "trntv/yii2-command-bus": "^2.0",
+    "intervention/image": "^2.3",
+    "vlucas/phpdotenv": "^2.0",
+    "bower-asset/admin-lte": "^2.0",
+    "bower-asset/font-awesome": "^4.0",
+    "bower-asset/html5shiv": "^3.0",
+    "bower-asset/jquery-slimscroll": "^1.3",
+    "bower-asset/flot": "^0.8",
+    "symfony/process": "^3.0",
+    "jpunanua/yii2-seotools": "@dev",
+    "drmabuse/yii2-slick-carousel": "@dev",
+    "2amigos/yii2-google-maps-library": "*",
+    "himiklab/yii2-sitemap-module": "*",
+    "kartik-v/yii2-widget-timepicker": "*",
+    "zelenin/smsru": "^4.1",
+    "fgh151/yii2-opengraph": "^0.0.1",
+    "wbraganca/yii2-dynamicform": "^2.0",
+    "bower-asset/js-cookie": "^2.1",
+    "ryhor123/yii2-seotools": "@dev",
+    "lesha724/yii2-youtube-widget": "*",
+    "kartik-v/yii2-export": "*",
+    "by-zer0/sms-assistant-php": "^1.2",
+    "guzzlehttp/guzzle": "^6.3",
+    "voskobovich/yii2-linker-behavior": "^4.0",
+    "mobiledetect/mobiledetectlib": "^2.8",
+    "axp-dev/ya-metrika": "^1.0",
+    "nesbot/carbon": "^1.32",
+    "kartik-v/yii2-widget-datepicker": "@dev",
+    "mirocow/yii2-yandex-maps": "@dev",
+    "himiklab/yii2-recaptcha-widget": "^1.2",
+    "vip9008/yii2-mdc": "@dev",
+    "yii2mod/yii2-enum": "*",
+    "alexantr/hootkigrosh": "^1.1",
+    "yiisoft/yii2-bootstrap4": "^2.0",
+    "2amigos/yii2-multi-select-widget": "^1.0",
+    "kotchuprik/yii2-odnoklassniki-authclient": "*",
+    "googleads/googleads-php-lib": "^41.0",
+    "biplane/yandex-direct": "^4.4",
+    "faisalman/simple-excel-php": "^0.3.15",
+    "shifrin/yii2-noty": "^1.0",
+    "ramsey/collection": "^0.3.0",
+    "snapappointments/bootstrap-select": "^1.13",
+    "yiisoft/yii2-imagine": "^2.2",
+    "miloschuman/yii2-highcharts-widget": "^6.0",
+    "rmrevin/yii2-fontawesome": "^3.4",
+    "almasaeed2010/adminlte": "^3.0",
+    "kartik-v/yii2-widgets": "^3.4",
+    "rodzadra/geolocation": "dev-master",
+    "yandex/geo": "dev-master",
+    "yandex/locator": "dev-master",
+    "kartik-v/yii2-date-range": "dev-master"
+  },
+  "require-dev": {
+    "yiisoft/yii2-debug": "^2.0.0",
+    "yiisoft/yii2-gii": "^2.0.0",
+    "yiisoft/yii2-faker": "^2.0.0",
+    "codeception/specify": "^0.4.3",
+    "codeception/verify": "^0.3.0",
+    "kint-php/kint": "^2.2"
+  },
+  "suggest": {
+    "trntv/yii2-debug-xhprof": "dev-master@dev"
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://asset-packagist.org"
+    }
+  ]
+}

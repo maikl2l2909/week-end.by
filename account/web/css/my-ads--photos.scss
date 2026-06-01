@@ -1,0 +1,19 @@
+@import "./common";
+@import "@material/layout-grid/mdc-layout-grid";
+@import "@material/card/mdc-card";
+
+.upload-kit li.upload-kit-input,
+.upload-kit li.upload-kit-item {
+  @include mdc-card-shape-radius(8px);
+  height: 120px;
+}
+
+.upload-kit li.upload-kit-item {
+  @extend .mdc-card--outlined;
+  border: none;
+  background-color: transparent;
+
+  img {
+    border-radius: inherit !important;
+  }
+}

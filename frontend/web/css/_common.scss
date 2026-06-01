@@ -1,0 +1,50 @@
+@use "./variables";
+@use "@material/list/mdc-list";
+@use "@material/menu-surface/mdc-menu-surface";
+@use "@material/menu/mdc-menu";
+@use "@material/button/mdc-button" with (
+  $mdc-theme-primary: variables.$mdc-theme-primary
+);
+@import "@material/typography/mdc-typography";
+@import "@material/layout-grid/mdc-layout-grid";
+
+$mdc-theme-primary: variables.$mdc-theme-primary;
+
+html {
+  font-size: 16px;
+}
+
+/*@media (max-width: 479px) {
+  html {
+    font-size: 14px;
+  }
+}*/
+
+.wrap {
+  .layout-grid {
+    margin-top: calc(50px - 8px);
+
+    .tab-bar {
+      margin-left: -16px;
+      margin-right: -16px;
+      width: calc(100% + 16px * 2);
+
+      .tab {
+        width: 50%;
+      }
+    }
+  }
+}
+
+@media (min-width: 600px) {
+  .wrap {
+    .layout-grid {
+      margin-top: calc(64px - 8px);
+    }
+  }
+}
+
+a, a:hover, a:focus {
+  color: variables.$mdc-theme-primary;
+  text-decoration: none;
+}

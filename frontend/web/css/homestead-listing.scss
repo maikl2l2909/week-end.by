@@ -1,0 +1,55 @@
+@import "./common";
+@import "@material/layout-grid/mdc-layout-grid";
+@import "@material/card/mdc-card";
+@import "@material/button/mdc-button";
+
+@media (min-width: 1264px) {
+  .container-fluid .container {
+    width: 1120px;
+  }
+}
+
+.navigation {
+  padding: 5px 0;
+  margin-left: -9px;
+  margin-top: -16px;
+
+  button {
+    height: 34px;
+    padding: 5px;
+    width: 34px;
+    min-width: 34px;
+
+    .mdc-button__icon {
+      margin-right: 0;
+    }
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+  }
+}
+
+h1 {
+  margin: 0;
+  padding: 0;
+}
+
+.address {
+  color: #515151;
+}
+
+.mdc-card {
+  padding: 1.5rem;
+
+  h2 {
+    font-weight: 500;
+  }
+}
+
+h2 {
+  padding-bottom: 16px;
+  margin: 0;
+}
+

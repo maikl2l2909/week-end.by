@@ -1,0 +1,55 @@
+# Mod_Autoindex
+
+<IfModule mod_autoindex.c>
+
+  # Запрещаем просмотр содержимого папок
+
+  Options -Indexes
+
+</IfModule>
+
+# Mod_Rewrite
+
+<IfModule mod_rewrite.c>
+
+    Options +FollowSymlinks
+
+    # Включаем mod_rewrite
+    RewriteEngine on
+
+
+    ## restaurants.loc ##
+
+    # the main rewrite rule for the frontend application
+    RewriteCond %{HTTP_HOST} ^restaurants.loc$ [NC]
+    RewriteCond %{REQUEST_URI} !^/(backend/web|admin|storage/web)
+    RewriteRule !^/frontend/web /frontend/web%{REQUEST_URI} [L]
+    # redirect to the page without a trailing slash (uncomment if necessary)
+    #RewriteCond %{REQUEST_URI} ^/admin/$
+    #RewriteRule ^(/admin)/ $1 [L,R=301]
+    # disable the trailing slash redirect
+    RewriteCond %{REQUEST_URI} ^/admin$
+    RewriteRule ^admin /backend/web/index.php [L]
+    # the main rewrite rule for the backend application
+    RewriteCond %{REQUEST_URI} ^/admin
+    RewriteRule ^admin(.*) /backend/web$1 [L]
+
+    # disable the trailing slash redirect
+    RewriteCond %{REQUEST_URI} ^/storage/web$
+    RewriteRule ^storage/web /storage/web/index.php [L]
+    # the main rewrite rule for the backend application
+    RewriteCond %{REQUEST_URI} ^/storage/web
+    RewriteRule ^storage/web(.*) /storage/web$1 [L]
+
+    # disable the trailing slash redirect
+    RewriteCond %{REQUEST_URI} ^/account/web$
+    RewriteRule ^account/web /account/web/index.php [L]
+    # the main rewrite rule for the backend application
+    RewriteCond %{REQUEST_URI} ^/account/web
+    RewriteRule ^account/web(.*) /account/web$1 [L]
+
+</IfModule>
+
+<FilesMatch \.(htaccess|htpasswd|svn|git)>
+    Require all denied
+</FilesMatch>

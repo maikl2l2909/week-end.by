@@ -1,0 +1,28 @@
+<?php
+
+use yii\helpers\Html;
+
+/* @var $this yii\web\View
+ * @var $model common\models\Homestead
+ * @var $cities [] common\models\City
+ */
+
+//JivositeAccountAsset::register($this);
+
+$this->title = Yii::t('frontend', 'Create Homestead');
+//$this->params['breadcrumbs'][] = ['label' => Yii::t('frontend', 'Flats'), 'url' => ['index']];
+//$this->params['breadcrumbs'][] = $this->title;
+?>
+<div class="property-create">
+
+    <h1><?= Html::encode($this->title) ?></h1>
+
+    <?= $this->render('_form', [
+        'model' => $model,
+        'modelBusiness' => $modelBusiness,
+        'modelBusinessPhone' => $modelBusinessPhone,
+        'cities' => $cities,
+        'modelVideo' => $modelVideo,
+    ]) ?>
+
+</div>

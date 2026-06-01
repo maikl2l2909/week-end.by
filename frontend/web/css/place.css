@@ -1,0 +1,257 @@
+.thumbnail-container {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.thumbnail-container > .thumbnail {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.cover-container {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.cover-image {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .cover-image {
+        padding: 20px 20px 0;
+    }
+}
+
+@media (min-width: 1200px) {
+    .cover-image {
+        padding: 25px 25px 0;
+    }
+}
+
+.tac {
+    text-align: center;
+}
+
+.place-name {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 0;
+    line-height: 32px;
+    padding-bottom: 0;
+}
+
+.place-district {
+    font-weight: 400;
+    color: #616161;
+}
+
+.btn {
+    margin-top: 10px;
+}
+
+.page-menu div {
+    border: solid 1px grey;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+@media (min-width: 992px) {
+    h2 {
+        font-size: 15px;
+    }
+}
+
+.place-caption {
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.54);
+}
+
+.place-map {
+    margin-top: 10px;
+}
+
+/* SLIDER */
+
+.slider {
+    margin-top: 15px;
+}
+
+@media (min-width: 768px) {
+    .slider {
+        padding: 0 50px;
+        margin-top: 30px;
+    }
+}
+
+.slick-prev {
+    left: 35px;
+    z-index: 1;
+}
+
+@media (min-width: 768px) {
+    .slick-prev {
+        left: 65px;
+    }
+}
+
+.slick-slide {
+    margin-left: 16px;
+}
+
+.slick-next {
+    right: 35px;
+}
+
+@media (min-width: 768px) {
+    .slick-next {
+        right: 65px;
+    }
+}
+
+/* DESCRIPTION */
+
+.description {
+    margin-top: 15px;
+}
+
+@media (min-width: 768px) {
+    .description {
+        margin-top: 30px;
+        padding: 0;
+    }
+}
+
+.description > div {
+    padding: 0;
+    color: #333;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+@media (min-width: 768px) {
+    .description > div {
+        padding: 0 50px;
+    }
+}
+
+.map {
+    margin-top: 15px;
+    padding: 0;
+}
+
+#qwe {
+    width: 100%;
+    padding: 0;
+}
+
+@media (min-width: 768px) {
+    #qwe {
+        padding: 0 50px;
+    }
+}
+
+#asd {
+    position: relative;
+    padding-bottom: 100%;
+}
+
+@media (min-width: 768px) {
+    #asd {
+        position: relative;
+        padding-bottom: 56.25%;
+    }
+}
+
+#map {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.another-properties {
+    margin-top: 30px;
+}
+
+.heading {
+    color: rgb(117, 117, 117);
+    font-size: 20px;
+    font-weight: 100;
+    margin-bottom: 10px;
+    line-height: 28px;
+}
+
+.thumbnail {
+    position: relative;
+}
+
+.thumbnail > a {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.thumbnail .caption {
+    padding: 7px 10px;
+}
+
+.caption h4 {
+    color: #212121;
+    font-size: 20px;
+    font-weight: 300;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    margin: 0;
+}
+
+.paragraph-end {
+    background-image: -webkit-gradient(linear, left top, right top, color-stop(0%, rgba(255, 255, 255, 0)), color-stop(100%, rgba(255, 255, 255, 1)));
+    background-image: -webkit-linear-gradient(left, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+    background: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+    filter: progid:DXImageTransform.Microsoft.gradient(GradientType=1, StartColorStr='#00ffffff', EndColorStr='#ffffff');
+    bottom: 0;
+    height: 25px;
+    max-height: 100%;
+    position: absolute;
+    right: 0;
+    width: 60px;
+}
+
+h4 .paragraph-end {
+    height: 21px;
+    width: 45px;
+}
+
+.district {
+    color: #616161;
+    font-size: 13px;
+    font-weight: 300;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.rooms-guests {
+    font-weight: 300;
+    margin-top: 10px;
+    color: rgb(141, 141, 141);
+}
+
+.caption .price-container {
+    margin-top: 10px;
+}
+
+.caption .price {
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 15px;
+    float: right;
+}

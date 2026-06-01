@@ -1,0 +1,72 @@
+/* Этот модуль необходимо подключать в таблицы стилей десктопных страниц города с картой */
+
+@use "./variables";
+@use "@material/tab-bar/mdc-tab-bar";
+@use "@material/tab-scroller/mdc-tab-scroller";
+@use "@material/tab-indicator/mdc-tab-indicator" with (
+  $mdc-theme-primary: variables.$mdc-theme-primary
+);
+@use "@material/tab/mdc-tab" with (
+  $mdc-theme-primary: variables.$mdc-theme-primary
+);
+
+h1 {
+  margin: 0;
+  padding: 0;
+}
+
+.sub-categories {
+  margin-bottom: 1rem;
+
+  ul {
+    -webkit-column-count: 2;
+    -moz-column-count: 2;
+    column-count: 2;
+    padding-left: 0;
+    list-style: none;
+    margin-bottom: 0;
+  }
+
+  @media (min-width: variables.$breakpoint-phone-landscape) {
+    ul {
+      -webkit-column-count: 4;
+      -moz-column-count: 4;
+      column-count: 4;
+    }
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+}
+
+footer .container {
+  width: auto;
+}
+
+@media (min-width: 768px) {
+  footer {
+    width: calc(100% / 12 * 7);
+  }
+}
+
+.city-map {
+  padding: 0;
+  display: block;
+  position: fixed;
+  top: calc(64px + 24px);
+  right: 24px;
+  left: auto;
+  bottom: 24px;
+  width: calc((100% - 24px*3) / 12 * 5);
+  //height: calc(100% - 64px - 24px*2);
+}
+
+.map-dynamic {
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+  //-webkit-box-shadow: 0 1px 6px 0 rgba(0,0,0,0.16);
+  //box-shadow: 0 1px 6px 0 rgba(0,0,0,0.16);
+  overflow: hidden;
+}

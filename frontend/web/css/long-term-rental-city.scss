@@ -1,0 +1,142 @@
+@use "./variables";
+@use "./common";
+@use "@material/card/mdc-card";
+//@use "./city-with-map-mobile";
+@use "./city-with-map";
+
+/////$mdc-theme-primary: city-with-map-mobile.$mdc-theme-primary;
+$list-card-media-width: 128px;
+
+@media (min-width: 600px) {
+  .navbar .navbar-nav > li > .dropdown-menu {
+    width: auto;
+  }
+}
+
+.grid-of-cards {
+  margin: 0 -8px;
+
+  .grid-of-cards__inner {
+    grid-row-gap: 8px;
+  }
+}
+
+.list-card {
+  .list-card__primary-action {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: row;
+    flex-direction: row;
+
+    .list-card__link {
+      height: 100%;
+      position: absolute;
+      width: 100%;
+      bottom: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    .list-card__media {
+      &.mdc-card__media--square {
+        width: $list-card-media-width;
+      }
+    }
+
+    .list-card__content {
+      bottom: 0;
+      left: $list-card-media-width;
+      position: absolute;
+      right: 0;
+      top: 0;
+
+      .list-card__primary {
+        padding: .5rem 1rem .5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .list-card__header {
+          overflow: hidden;
+
+          .list-card__title {
+            margin: 0;
+            line-height: 1.5rem;
+            font-weight: 400;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+          }
+
+          .list-card__subtitle {
+            margin: 0;
+            color: rgba(0,0,0,.6);
+            color: var(--mdc-theme-text-secondary-on-background,rgba(0,0,0,.6));
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+          }
+        }
+
+        .list-card__price {
+          line-height: 1.5rem;
+
+          .list-card__price-caption {
+            text-align: center;
+          }
+        }
+      }
+
+      .list-card__secondary, .list-card__tertiary {
+        padding: 0 1rem .5rem;
+        color: rgba(0,0,0,.6);
+        color: var(--mdc-theme-text-secondary-on-background,rgba(0,0,0,.6));
+
+        .list-card__price {
+          font-weight: 500;
+          color: rgba(0,0,0,.87);
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 600px) {
+  .grid-of-cards {
+    margin: unset;
+
+    .grid-of-cards__inner {
+      grid-row-gap: 24px;
+    }
+  }
+
+  .list-card {
+    .list-card__primary-action {
+      .list-card__media.mdc-card__media--square {
+        width: 296px;
+
+        &::before {
+          margin-top: calc(100% * 202 / 296);
+        }
+      }
+
+      .list-card__content {
+        left: 296px;
+
+        .list-card__primary {
+          padding: 1rem;
+          flex-direction: row;
+
+          .list-card__price {
+
+          }
+        }
+      }
+    }
+  }
+}
+
+.dropup-footer {
+  display: inline-block;
+  margin-left: 15px;
+}

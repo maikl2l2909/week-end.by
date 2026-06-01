@@ -1,0 +1,73 @@
+# Env
+/.env
+
+# composer
+/vendor
+composer.phar
+## remove in production!
+# composer.lock
+
+# IDE
+.idea
+nbproject
+.buildpath
+.project
+.settings
+
+# windows thumbnail cache
+Thumbs.db
+
+# Mac DS_Store Files
+.DS_Store
+
+# phpunit
+phpunit.phar
+/phpunit.xml
+
+# Vagrant
+/.vagrant
+
+# PhpStorm
+/.idea
+
+#web services
+
+google67949f7baf4fb277.html
+yandex_38541a971e732a68.html
+
+# +-----+
+# |phpbu|
+# +-----+
+backups
+phpbu.phar
+phpbu.xml
+
+/node_modules
+
+# Safe public upload ignores
+.env
+.env.*
+!.env.example
+!.env.dist
+!.env.docker.dist
+vendor/
+node_modules/
+bower_components/
+npm-asset/
+runtime/
+storage/logs/*
+logs/
+*.log
+frontend/web/assets/
+backend/web/assets/
+api/web/assets/
+web/assets/
+public/assets/
+public/storage/
+bootstrap/cache/*.php
+.DS_Store
+Thumbs.db
+# Database dumps / archives (excluded from GitHub upload)
+*.sql
+*.rar
+

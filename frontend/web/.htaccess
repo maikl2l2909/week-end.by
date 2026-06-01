@@ -1,0 +1,21 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_URI} kvartiry-na-sutki/minsk$
+RewriteRule ^(.*)$ /minsk/kvartiry-na-sutki [L,R=301]
+
+RewriteCond %{REQUEST_URI} kvartiry-na-sutki/brest$
+RewriteRule ^(.*)$ /brest/kvartiry-na-sutki [L,R=301]
+
+RewriteCond %{REQUEST_URI} restorany/minsk$
+RewriteRule ^(.*)$ /minsk/restorany [L,R=301]
+
+RewriteCond %{REQUEST_URI} restorany/brest$
+RewriteRule ^(.*)$ /brest/restorany [L,R=301]
+
+#Force non-www:
+RewriteCond %{HTTP_HOST} ^www\.weekend\.by [NC]
+RewriteRule ^(.*)$ http://weekend.by/$1 [L,R=301]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php

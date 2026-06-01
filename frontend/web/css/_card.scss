@@ -1,0 +1,23 @@
+.card__primary {
+  padding: 1rem;
+}
+
+.card__title {
+  font-weight: 400;
+  margin: 0;
+}
+
+.card__secondary, .card__subtitle {
+  color: rgba(0,0,0,.54);
+  color: var(--mdc-theme-text-secondary-on-background,rgba(0,0,0,.54));
+}
+
+.card__subtitle {
+  margin: 0;
+  font-weight: 400;
+}
+
+.card__secondary {
+  padding: 0 1rem 8px;
+}
+

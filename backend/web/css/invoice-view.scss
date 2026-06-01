@@ -1,0 +1,36 @@
+@import "./common";
+@import "@material/list/mdc-list";
+@import "@material/card/mdc-card";
+
+button.mdc-fab {
+  display: flex;
+  margin-left: auto;
+}
+
+.mdc-list-item {
+  will-change: unset !important;
+}
+
+.list--avatar-list {
+  .list-item__graphic {
+    margin-left: -16px;
+    width: 100px;
+    height: 56px;
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+    border-radius: 0;
+  }
+
+  .mdc-list-divider--inset {
+    margin-left: 116px;
+    width: calc(100% - 116px);
+  }
+
+  .mdc-list-divider--inset:last-child {
+    display: none;
+  }
+}
+
+.field-period-invoice_id {
+  display: none;
+}

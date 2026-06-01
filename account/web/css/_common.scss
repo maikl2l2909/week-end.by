@@ -1,0 +1,12 @@
+@use "@material/typography/mdc-typography";
+@forward "@material/typography/mdc-typography";
+@use "@material/button/mdc-button";
+@forward "@material/button/mdc-button" as mdc-button-*;
+
+@import "@material/layout-grid/mdc-layout-grid";
+
+html {
+  font-size: 16px;
+  font-family: Roboto, sans-serif;
+}
+

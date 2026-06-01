@@ -1,0 +1,42 @@
+@import "./common";
+
+h1 {
+  padding: 0 0 8px;
+}
+
+.price {
+  text-align: unset;
+}
+
+.card-title {
+  margin-bottom: 8px;
+}
+
+.slick-slider {
+  .slick-list {
+    padding-top: 100%;
+
+    .slick-track {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+
+      .slick-slide {
+        background-repeat: no-repeat;
+        background-position: 50%;
+        background-size: cover;
+        width: 480px;
+        height: 100%;
+      }
+    }
+  }
+
+  .slick-dots {
+    position: relative;
+  }
+
+  ul {
+    bottom: unset;
+  }
+}
+

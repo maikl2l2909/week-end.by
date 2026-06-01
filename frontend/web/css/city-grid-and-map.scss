@@ -1,0 +1,27 @@
+@import "./common";
+@import "./grid-card";
+@import "@material/card/mdc-card";
+
+.wrap > .mdc-layout-grid {
+  margin-top: 50px;
+}
+
+@media (min-width: 768px) {
+  .wrap > .mdc-layout-grid {
+    margin-top: 64px;
+  }
+}
+
+.grid-card__primary {
+  padding: 1rem;
+}
+
+.city-map {
+  padding: 0;
+  display: block;
+  position: fixed;
+  top: 64px;
+  right: 0;
+  left: auto;
+  bottom: 0;
+}

@@ -1,0 +1,82 @@
+
+.thumbnail {
+    position: relative;
+}
+
+.thumbnail .caption {
+    position: relative;
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+    .thumbnail > div.block-header {
+        height: 25vh;
+    }
+}
+
+@media (min-width: 768px) {
+    .thumbnail .caption {
+        padding: 24px 24px 16px;
+    }
+}
+
+.caption .price,
+.map_balloon_price {
+    font-size: 16px;
+    font-weight: 400;
+    color: #ef6c00;
+    text-transform: uppercase;
+}
+
+.caption .h2 {
+    color: rgb(51,51,51);
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.caption > div,
+.map_balloon_rooms{
+    font-weight: 400;
+}
+
+.card-footer {
+    padding: 8px 16px;
+    border-top: 1px solid #E0E0E0;
+}
+
+.neighborhood, .cuisine {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.54);
+}
+
+.price-rating {
+    font-size: 14px;
+}
+
+.listing .btn {
+    display: block;
+    text-align: left;
+}
+
+.caption .h3 {
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 24px;
+    white-space: nowrap;
+    word-wrap: normal;
+    overflow: hidden;
+    position: relative;
+    color: rgba(0, 0, 0, 0.54);
+}
+
+.dropup-footer {
+    display: inline-block;
+    margin-left: 15px;
+}
+
+@media (max-width: 1200px) {
+    .listing-favorite {
+        padding: 0 8px;
+    }
+}

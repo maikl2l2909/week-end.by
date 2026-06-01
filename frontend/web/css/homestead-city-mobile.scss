@@ -1,0 +1,61 @@
+@import "./common";
+@import "./card";
+@import "@material/card/mdc-card";
+@import "@material/icon-button/mdc-icon-button";
+@import "./city-with-map";
+@import "./mobile-forms";
+
+.wrap > .container-fluid {
+  padding: 0;
+}
+
+.carousel-control {
+  display: flex;
+}
+
+@media (max-width: 767px) {
+  .tab-1, .tab-2 {
+    text-transform: uppercase;
+    padding: 18px 20px 18px 20px;
+    text-align: center;
+    border-bottom: 1px solid #d6d6d6;
+    margin-bottom: 15px;
+    color: #797979;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    height: 48px;
+  }
+}
+
+@media (max-width: 767px) {
+  .tab-active {
+    padding: 18px 20px 17px 20px;
+    border-bottom: 2px solid #66afe9;
+    color: #66afe9;
+  }
+}
+
+@media (min-width: 768px) {
+  .city-map {
+    padding: 0;
+    display: block;
+    position: fixed;
+    top: 64px;
+    right: 0;
+    left: auto;
+    bottom: 0;
+  }
+}
+
+.youtube-label {
+  position: absolute;
+  color: #ff0000;
+  z-index: 1;
+  top: 6px;
+  left: 6px;
+}
+
+.fa-youtube {
+  font-size: 2rem;
+}

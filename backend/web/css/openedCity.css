@@ -1,0 +1,9 @@
+.opened { cursor: pointer; display: table-row}
+thead th, thead td { text-align: center; padding: 8px 1px; }
+table { table-layout: fixed; text-align: center; }
+.tableFixHead { overflow-y: auto; height: calc(100vh - 115px); }
+.td_fixed, .th_fixed { position: sticky; top: 105px; background: #fff; z-index: 9999; width: 100%; }
+.td_fixed { top: 0; }
+.table>thead>tr>th { vertical-align: middle; }
+.table > thead:first-child > tr:first-child > tr > th, .table>tbody>td { overflow: hidden }
+.fa-minus:before { color: #333; }

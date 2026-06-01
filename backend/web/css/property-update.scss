@@ -1,0 +1,7 @@
+@import "./common";
+@import "@material/form-field/mdc-form-field";
+@import "@material/checkbox/mdc-checkbox";
+
+.mdc-layout-grid__inner {
+  row-gap: unset;
+}

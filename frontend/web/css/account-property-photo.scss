@@ -1,0 +1,24 @@
+// Required
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/mixins";
+
+// Optional
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/images";
+@import "bootstrap/scss/code";
+@import "bootstrap/scss/grid";
+
+@import "../node_modules/startbootstrap-sb-admin-2/css/sb-admin-2.min";
+
+// Your variable overrides
+//$body-bg: #000;
+//$body-color: #111;
+
+// Bootstrap and its default variables
+@import "bootstrap/scss/bootstrap";
+
+html {
+  font-size: 16px !important;
+}

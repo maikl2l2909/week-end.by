@@ -1,0 +1,21 @@
+/* Этот модуль необходимо подключать в таблицы стилей мобильных страниц города с картой */
+
+@use "./variables";
+@use "@material/tab-bar/mdc-tab-bar";
+@use "@material/tab-scroller/mdc-tab-scroller";
+@use "@material/tab-indicator/mdc-tab-indicator" with (
+  $mdc-theme-primary: variables.$mdc-theme-primary
+);
+@use "@material/tab/mdc-tab" with (
+  $mdc-theme-primary: variables.$mdc-theme-primary
+);
+
+h1 {
+  margin: 0;
+  padding: 0;
+}
+
+.btn-filter-menu{
+  margin: 0 0 8px 16px;
+}
+

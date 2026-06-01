@@ -1,0 +1,65 @@
+@use "@material/card/mdc-card";
+
+.horizontal-card {
+    .horizontal-card__primary-action {
+        display: -ms-flexbox;
+        display: flex;
+        -ms-flex-direction: row;
+        flex-direction: row;
+        cursor: auto;
+
+        a {
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            position: absolute;
+            z-index: 1;
+        }
+
+        .horizontal-card__media {
+            width: 110px;
+        }
+
+        .horizontal-card__primary {
+            padding: 1rem;
+
+            .horizontal-card__title {
+                margin: 0;
+            }
+
+            .horizontal-card__subtitle {
+                margin: 0;
+            }
+        }
+
+        .horizontal-card__secondary, .horizontal-card__subtitle {
+            color: rgba(0,0,0,.54);
+            color: var(--mdc-theme-text-secondary-on-background,rgba(0,0,0,.54));
+        }
+    }
+}
+
+li{
+    list-style-type: none;
+}
+.property-photo{
+    background-size: cover;
+}
+.block-content{
+    margin-bottom: 5px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.thumbnail .caption {
+    padding: 5px 0;
+}
+.block-content h3{
+    font-size: 20px;
+    margin-top: 0;
+}
+.block-content p {
+    font-size: 13px;
+    margin: 0;
+}
+

@@ -1,0 +1,33 @@
+@use "./common";
+@use "./card-horizontal";
+
+.horizontal-card__primary {
+  overflow: hidden;
+}
+
+.horizontal-card__title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.statistics-info {
+  margin-top: 8px;
+}
+
+.statistics-info, .statistics-info > span {
+  display: flex;
+  font-family: Roboto, sans-serif;
+  font-size: 13px;
+  align-items: center;
+}
+
+.statistics-info > span:nth-child(2)  {
+  margin: 0 8px;
+}
+
+.statistics-info i {
+  color: #d6d6d6;
+  margin-right: 4px;
+}
+//
